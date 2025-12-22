@@ -5,9 +5,15 @@ export default {
     "./src/**/*.{js,jsx,ts,tsx}",
   ],
   theme: {
-    extend: {      fontFamily: {
+    extend: {
+      fontFamily: {
         spicy: ['"Spicy Rice"', 'cursive'], // nombre personalizado
-      },},
+      },
+      fontFamily: {
+        sans: ['Source Sans 3', 'sans-serif'],
+      },
+
+    },
   },
   plugins: [],
 };
